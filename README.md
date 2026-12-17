@@ -5,7 +5,7 @@
 MapApp — это веб-приложение для интерактивного поиска мест на карте. Проект использует библиотеку Leaflet.js для рендеринга карт и OpenStreetMap (Nominatim API) для геокодинга, позволяя пользователям находить города, улицы и заведения по всему миру.
 
 * 🎨 **Figma:** https://www.figma.com/design/NRERiS9qhGhoZ8jAJ13EmC/map-app?node-id=0-1&t=LN36lXGityjIU8mk-1
-* 📊 **Presentation:** https://canva.link/web-project-3-isl-rmb
+* 📊 **Presentation:** (https://drive.google.com/file/d/16gOkyORtvZEcBoxlusJTGcnJ39SsFIIY/view?usp=drivesdk)
 
 ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
